@@ -1,14 +1,33 @@
-# Control System Project
+# Mass-Spring-Damper Control System
 
-This project includes MATLAB and Simulink analysis of a mass-spring-damper system.
+MATLAB and Simulink based analysis of a mass-spring-damper control system.
 
-Contents:
-- Transfer function analysis
-- Step response
+## Contents
+
+### Section 1 – Transfer Function Analysis
+- Transfer function definition
 - Pole-zero analysis
-- Simulink implementation
-- System response evaluation
+- Impulse response analysis
 
-Tools:
+### Section 2 – Time Response Analysis
+- Step response analysis
+- Final value theorem
+- Transient response evaluation
+- Simulink system modeling
+
+### Section 3 – State Space Representation
+- State-space conversion
+- Controllable and observable canonical forms
+- Simulink implementation
+
+### Section 4 – PID Controller Design
+- PID controller implementation
+- Parameter tuning
+- System performance analysis
+
+## Tools Used
 - MATLAB
 - Simulink
+
+## Report
+- Technical report included in the repository
